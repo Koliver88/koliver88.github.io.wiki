@@ -12,5 +12,8 @@ A short 100+ word Bio about myself.
 
 ## Experience 
 
-## Skill Set 
+## Skill Set
+* Interpersonal Skills 
+* Communication Skills 
+*  
 
