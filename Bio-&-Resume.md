@@ -2,7 +2,7 @@
 A short 100+ word Bio about myself. 
 
 # Resume 
-
+[Resume ](https://docs.google.com/document/d/1pmjTzvMvt24AmUt24cqhXFWmDJWGSZrvGpLCRMBgkho/edit?usp=sharing)
 ## Contact Information 
 
 ## Education 
