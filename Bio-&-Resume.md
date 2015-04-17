@@ -15,7 +15,29 @@ My name is Kaitlyn Oliver, but I go by Katie. I'm currently a student at Eastern
 3. Eastern Washington University 
 * 2014-graduating 2016
    * Bachelor of Arts, Minor in Journalism, Leadership Certificate
-## Experience 
+## Experience
+# Dutch Bros
+2011 - Current
+Barista	 and Intern in Public Relations Branch	
+Top rated drive through coffee company in Spokane that excels in quality, customer service and has a quick pace environment. 
+Extensive experience with customer service. I have learned multitudes on how to excel in customer service through working at Dutch Bros. “Making the world a better place one cup of coffee at a time.” 
+
+# Heidehof Farm USA
+2013 -2014 
+Caretaker, horse exerciser, and supervision of facility. 	
+My duty was to feed, clean stalls, ride horses, and manage the barn during my shift. 
+Heidehof Farms has a superior level of expectations for operations. 
+The owner of Heidehof (Janet Walker) often complimented me on my work ethic, skill with horses and exceeded her expectations. 
+
+# Rusty Moose
+2010-2011
+Busser, Hostess, Food Runner.        
+Extensive customer service.
+Fast Pace environment 
+Effective communication with employees and customers. 
+Organization
+
+
 
 ## Skill Set
 * Interpersonal Skills 
