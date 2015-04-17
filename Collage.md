@@ -10,8 +10,20 @@
 # Videos
 
 [Chai's Jumping Show ](https://www.youtube.com/watch?v=Nd6-VfeFRVw)
-
 <iframe width="560" height="315" src="https://www.youtube.com/embed/Nd6-VfeFRVw" frameborder="0" allowfullscreen></iframe>
+
+
+[Buck Brannaman](https://youtu.be/enYo0r-4OoE)
+<iframe width="560" height="315" src="https://www.youtube.com/embed/enYo0r-4OoE" frameborder="0" allowfullscreen></iframe>)
+
+[FEI Dressage Freestyle](https://youtu.be/PVpIwFdKrD4)
+<iframe width="560" height="315" src="https://www.youtube.com/embed/PVpIwFdKrD4" frameborder="0" allowfullscreen></iframe>
+
+[Merlin Bull Fighting Horse](https://youtu.be/fz8BiTtoLp8)
+<iframe width="420" height="315" src="https://www.youtube.com/embed/fz8BiTtoLp8" frameborder="0" allowfullscreen></iframe>)
+
+[Cross Country Jumping Helmet Cam.](https://youtu.be/7_ETEVzzcbc)
+<iframe width="560" height="315" src="https://www.youtube.com/embed/7_ETEVzzcbc" frameborder="0" allowfullscreen></iframe>
 
 # Audio 
 
