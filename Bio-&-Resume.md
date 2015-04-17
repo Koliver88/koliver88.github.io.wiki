@@ -70,3 +70,40 @@ Organization
 * Interpersonal Skills 
 * Communication Skills 
 * Leadership
+
+
+## Volunteer Work
+ 
+
+#### Trinity Cowboy Church
+
+_2015-Current_
+     
+Four Lakes, WA.
+
+Sunday School teacher and helper.     
+
+
+#### West Central Community Center   Spokane, WA.
+
+_2014_
+
+Child care at after school care program.       
+
+#### One* (Church Organization)   
+
+_2013_
+
+Spokane Valley, WA.
+ 
+Barista in cafe.       
+
+
+#### Free Rein Therapeutic Riding School 
+  
+_Winter of 2011_
+
+Spokane, WA
+
+Horse leader/caretaker.       
+
