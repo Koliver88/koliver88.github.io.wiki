@@ -8,13 +8,16 @@ My name is Kaitlyn Oliver, but I go by Katie. I'm currently a student at Eastern
 
 ## Education 
 1. High School 
-2. Community College
+* 2007-2011
+2. Community College 
+* 2011-2014
+   * Associate of Arts 
 3. Eastern Washington University 
-
+* 2014-graduating 2016
+   * Bachelor of Arts, Minor in Journalism, Leadership Certificate
 ## Experience 
 
 ## Skill Set
 * Interpersonal Skills 
 * Communication Skills 
 *  
-
