@@ -7,14 +7,17 @@ My name is Kaitlyn Oliver, but I go by Katie. I'm currently a student at Eastern
 ## Contact Information 
 
 ## Education 
-1. High School 
-* 2007-2011
-2. Community College 
-* 2011-2014
-   * Associate of Arts 
-3. Eastern Washington University 
-* 2014-graduating 2016
-   * Bachelor of Arts, Minor in Journalism, Leadership Certificate
+High School 
+2007-2011
+
+Spokane Falls Community College 
+2011-2014
+ Associate of Arts 
+
+Eastern Washington University 
+2014-graduating 2016
+Bachelor of Arts, Minor in Journalism, Leadership Certificate
+
 ## Experience
 # Dutch Bros
 2011 - Current
