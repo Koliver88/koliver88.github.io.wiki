@@ -9,6 +9,12 @@
 
 # Videos
 
+[Chai's Show in Post Falls Idaho](https://youtu.be/p2aBY64FvNU)
+<iframe width="560" height="315" src="https://www.youtube.com/embed/p2aBY64FvNU" frameborder="0" allowfullscreen></iframe>
+
+[Chai's Last show of the season 2014](https://youtu.be/fcXZxKbnZ4Q)
+<iframe width="560" height="315" src="https://www.youtube.com/embed/fcXZxKbnZ4Q" frameborder="0" allowfullscreen></iframe>
+
 [Chai's Jumping Show ](https://www.youtube.com/watch?v=Nd6-VfeFRVw)
 <iframe width="560" height="315" src="https://www.youtube.com/embed/Nd6-VfeFRVw" frameborder="0" allowfullscreen></iframe>
 
